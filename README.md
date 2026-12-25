@@ -184,3 +184,8 @@ Modify these conditions to adjust the rules.
 npm run build
 npm run preview
 ```
+
+## 📄 License
+
+The source code is released under the MIT license — see [LICENSE](LICENSE).
+AI-generated assets (textures, sprites) and species data are NOT covered by the MIT license; see [NOTICE](NOTICE) for provenance and usage conditions.

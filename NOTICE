@@ -1,0 +1,39 @@
+NOTICE
+
+License scope
+-------------
+The MIT license (see LICENSE) covers the source code of this project
+(the src/ directory — TypeScript / React).
+
+The visual assets and data distributed in this repository are NOT covered
+by the MIT license. They are subject to separate, distinct conditions,
+described below.
+
+Asset provenance
+----------------
+- Decor sprites and textures (fish, plants, corals, rocks, substrates,
+  tank backgrounds): AI-generated images produced with ComfyUI / SDXL.
+  They live in public/textures/ (subdirectories substrate/, background/,
+  sprites/, sprites/anim/, sprites/anim-atlas/).
+- Fish swim-frame atlases: derived from video clips generated with the
+  LTX model.
+- Species data for the Discover section (scientific names, descriptions,
+  etc.): sourced from Fishipedia.
+
+Generative model restrictions
+-----------------------------
+The licenses of the generative models used to produce these assets
+(SDXL, LTX) may impose usage restrictions on their outputs. Reusers are
+responsible for verifying the applicable model licenses and terms before
+reusing, redistributing or commercializing any generated asset.
+
+Fishipedia attribution
+----------------------
+Species data in the Discover section comes from Fishipedia, which is
+credited as the source of that data.
+
+No warranty
+-----------
+This NOTICE is provided for informational purposes only. It is not legal
+advice, and no warranty or guarantee of any kind is given regarding the
+licensing status of any asset.
